@@ -1,6 +1,11 @@
 Static Model release notes
 ===========================
 
+1.2.1
+=====
+* Verify the StaticModel serializer fields with Django REST framework 3.18.3
+  on Django 5.2 and update the test-only dependency to the DRF 3.18 series.
+
 1.1.5
 =====
 * Republish 1.1.4 fixes as a new version after yanking incomplete 1.1.4.

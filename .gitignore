@@ -55,3 +55,6 @@ docs/_build/
 
 # PyBuilder
 target/
+
+# Repository-local temporary files
+tmp/
